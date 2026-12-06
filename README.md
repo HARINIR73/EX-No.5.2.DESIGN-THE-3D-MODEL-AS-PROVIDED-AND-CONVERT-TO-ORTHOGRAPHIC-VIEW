@@ -11,34 +11,98 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEEDURE:
-1.Start a new sketch on the top (XY) construction plane
+STEP 1: Create a new Fusion design
+1. Open Autodesk Fusion and select File > New Design.
+2. In the Browser on the left, expand Document Settings.
+3. Check the active units and change them to mm if needed.
+4. Save the design using File > Save, and give it a name such as Table.
+5. Use the ViewCube to become familiar with the top, front, and side views.
+6. <img width="292" height="227" alt="Screenshot 2026-11-17 203411" src="https://github.com/user-attachments/assets/d6c2bbc4-6310-402f-85ff-3c478e76266b" />
 
-2. Use the Center Rectangle tool to draw a square representing the outer edges of the table.
- 
-3.<img width="472" height="251" alt="image" src="https://github.com/user-attachments/assets/5337246d-4529-421c-97e5-45705748e76b" />
+STEP 2: Sketch the tabletop outline
+1. Select Create Sketch from the toolbar.
+2. Select the XY plane, which will be the tabletop’s horizontal plane.
+3. Select Create > Rectangle > Center Rectangle.
+4. Click the origin to place the center of the tabletop.
+5. Move the pointer away from the origin and click again to draw a square.
+6. Press D for Sketch Dimension, select one side, and enter the tabletop length.
+7. Dimension the adjacent side to the same value so the outline is square.
+8. Select Finish Sketch.
+9.  <img width="472" height="251" alt="image" src="https://github.com/user-attachments/assets/5337246d-4529-421c-97e5-45705748e76b" />
 
-4.Select the Extrude tool and pull the square upward to the total desired height of the table.
 
-5.<img width="445" height="498" alt="Screenshot 2026-11-17 162043" src="https://github.com/user-attachments/assets/a214555e-4a09-4f45-9ced-6b7abe6a7afd" />
+STEP 3: Extrude the tabletop
+1. Select Solid > Create > Extrude, or press E.
+2. Select the square profile you just sketched.
+3. Enter the tabletop thickness in the Distance box.
+4. Set Operation to New Body.
+5. Check the preview to make sure the tabletop grows upward from the sketch plane.
+6. Select OK.
+   
+STEP 4: Start a sketch for the first leg
+1. Rotate the model so you can see its underside.
+2. Select Create Sketch, then click the underside face of the tabletop.
+3. Select Create > Rectangle > Two-Point Rectangle.
+4. Draw a small square near one corner, leaving a little space between the leg and the tabletop’s outer edges.
+5. Press D and set the leg’s width and its distance from the two nearby edges.
+6. Select Finish Sketch.
+7. <img width="1618" height="95" alt="Screenshot 2026-11-16 024154" src="https://github.com/user-attachments/assets/acc961cc-ff57-47ee-aa38-8a005c32fdf0" />
 
-6.Create a new sketch on one of the vertical side faces of the solid block.
+   
+STEP 5: Extrude the first leg
+1. Press E to open the Extrude command.
+2. Select the square profile for the leg.
+3. Enter the leg length so it extends downward from the tabletop.
+4. Set Operation to Join so the leg connects to the tabletop.
+5. Check the direction arrow. If it points upward, flip the direction.
+6. Select OK.
+7. <img width="437" height="522" alt="Screenshot 2026-11-17 215440" src="https://github.com/user-attachments/assets/3b69697e-5f20-40e4-9fc3-18ad08fe66ba" />
 
-7.Draw a rectangle on the bottom edge, leaving even margins on the left, right, and top to form the legs and apron.
+   
+STEP 6: Create the second leg with a rectangular pattern
+1. Select Create > Pattern > Rectangular Pattern.
+2. Set Pattern Type to Features.
+3. Select the leg’s extrusion feature from the Timeline at the bottom.
+4. Choose the direction along the tabletop’s length.
+5. Set the quantity to 2 and enter the distance between the leg positions.
+6. Check that the second leg appears at the opposite end of that side, then continue.
+   
+STEP 7: Add legs in the other direction
+1. In the same pattern command, add a second direction along the tabletop’s width.
+2. Set the quantity in that direction to 2.
+3. Enter a spacing that places the legs near the other pair of corners.
+4. Check the preview: there should be four legs, one near each corner.
+5. Confirm that the legs stay within the tabletop edges.
+6. Select OK to finish the pattern.
+7.
+   
+STEP 8: Round the tabletop edges
+1. Select Modify > Fillet.
+2. Click the outside edges along the top of the tabletop.
+3. Enter a small radius to create the softened edge shown in the image.
+4. Review the preview to check that the tabletop still has a flat top.
+5. Reduce the radius if it rounds too much of the tabletop.
+6. Select OK.
+7. .<img width="270" height="283" alt="Screenshot 2026-11-17 162307" src="https://github.com/user-attachments/assets/e1024e89-8b84-4b35-81ff-b4b2c7a219b7" />
 
-8.Use the Extrude tool set to Cut and All to remove the inner rectangle through the entire block.
 
-9.<img width="270" height="283" alt="Screenshot 2026-11-17 162307" src="https://github.com/user-attachments/assets/e1024e89-8b84-4b35-81ff-b4b2c7a219b7" />
+   
+STEP 9: Check the model
+1. Use the ViewCube to inspect the model from the top, front, and side.
+2. Return to the isometric view and compare it with the image.
+3. Check that the tabletop is square and the four legs are in the corner areas.
+4. Confirm that each leg reaches the same distance below the tabletop.
+5. Make sure the tabletop’s top surface is flat and its edges are gently rounded.
+6. If a leg is misplaced, right-click its sketch or pattern in the Timeline and choose Edit.
+   
+STEP 10: Save the finished design
+1. Press Ctrl+S or select File > Save.
+2. Confirm the file name and save location.
+3. If you need to submit a picture, leave the model in an isometric view and take a screenshot.
+4. <img width="492" height="526" alt="Screenshot 2026-11-17 162539" src="https://github.com/user-attachments/assets/d6f810e3-53d4-4fc4-a775-3f3c9c49a448" />
 
-10. Create another sketch on the perpendicular vertical side face.
- 
-11.Draw an identical inner rectangle matching the leg thickness and apron height of the first cutout.
 
-12.Extrude-cut this second rectangle completely through the model to form all four legs.
-
-13.Apply the Fillet tool to the four top outer edges of the tabletop for a smooth, rounded finish.
-
-14.<img width="492" height="526" alt="Screenshot 2026-11-17 162539" src="https://github.com/user-attachments/assets/d6f810e3-53d4-4fc4-a775-3f3c9c49a448" />
-
+   
 
 
 
